@@ -1,9 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0f2027,50:203a43,100:00c853&text=Prathamesh%20Apsingekar&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Cybersecurity%20Engineer%20%7C%20Application%20Security%20%7C%20Blockchain%20Security&descSize=20&descAlignY=58&animation=fadeIn" alt="Prathamesh Apsingekar - Cybersecurity banner" />
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00C853&center=true&vCenter=true&width=700&lines=MSc+Cybersecurity+Engineering+%40+University+of+Warwick;Application+Security+%7C+VAPT+%7C+Digital+Forensics;AI+for+Cyber+Security+%7C+Blockchain+%26+IPFS;Always+learning.+Always+securing." alt="Typing intro" />
+  <img src="assets/banner.svg" width="100%" alt="Prathamesh Apsingekar - Cybersecurity Engineer" />
 </p>
 
 <p align="center">

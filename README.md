@@ -16,7 +16,7 @@
 - 🛡️ Background in **application security**, **vulnerability assessment & penetration testing (VAPT)** and **digital forensics**
 - 🔗 Built a final-year project on **blockchain and IPFS** for tamper-proof document verification
 - 🌐 Previously a BE in Information Technology (Pune, 2021–2025) with a web development foundation (MERN)
-- 📚 Currently learning: Ethical Hacking (CEH), network security, and applying AI to threat detection
+- 📚 Currently learning: network security, digital forensics, and applying AI to threat detection
 - 🤝 Open to collaborating on security tooling, CTF teams and research
 
 ---
@@ -69,16 +69,16 @@
 ## Experience
 
 - **Application Security Intern, Elite Softwares**: security testing of web applications
-- **EY GDS, MERN project**: built a collaborative editor on the MERN stack
+- **MERN Stack Developer Intern, EY Technology Solutions** (Mar-Apr 2025): built a real-time collaboration tool with MongoDB, Express, React, Node.js and Socket.IO
 
 ---
 
 ## Certifications and Learning
 
-- 🎯 **CEH (Certified Ethical Hacker)**: in progress
-- 🧪 **TryHackMe**: hands-on labs and Advent of Cyber, see my [profile](https://tryhackme.com/p/Phoenixx25)
+- 🎯 **Certified Ethical Hacker (CEH)**, EC-Council (issued Mar 2026)
+- 🧪 **TryHackMe Advent of Cyber 2025**: completed all 24 challenges, see my [profile](https://tryhackme.com/p/Phoenixx25)
 - 🏦 **Mastercard Cybersecurity Virtual Experience (Forage)**
-- 🛡️ **Google Cybersecurity Certificate** coursework
+- 🛡️ **Google Cybersecurity Professional Certificate** (Coursera, Feb 2026)
 - 🏅 **Warwick Award** and **CyberSafe** programme
 
 ---

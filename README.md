@@ -68,7 +68,7 @@
 
 ## Experience
 
-- **Application Security Intern, Elite Softwares**: security testing of web applications
+- **Application Security Intern, Elite Softwares** (Jul 2025 - Jan 2026): built a web vulnerability scanner and applied secure coding practices to a full-stack web portal
 - **MERN Stack Developer Intern, EY Technology Solutions** (Mar-Apr 2025): built a real-time collaboration tool with MongoDB, Express, React, Node.js and Socket.IO
 
 ---

@@ -61,7 +61,7 @@
 | --- | --- |
 | [**Simple Vulnerability Scanner**](https://github.com/Mesh2509/Simple_Vulnerability_Scanner) | A lightweight scanner for spotting common vulnerabilities |
 | **DoQfy** | Digital document verification using blockchain and IPFS (final-year project) |
-| **Digital Forensic Investigation** | Forensic analysis and reporting using Autopsy (Warwick coursework) |
+| **Digital Forensics** | Digital forensic investigation and reporting using Autopsy (WM9C1 coursework) |
 | **Network Security** | Secure network designed for MedTechnX Ltd., a healthcare tech firm (WM9PD coursework): VLSM, OSPF, DMZ, ZPF firewall, ACLs, AAA/RADIUS and SSH hardening in Cisco Packet Tracer |
 | [**Google Cyber Security Course**](https://github.com/Mesh2509/Google_Cyber_Security_Course) | Notes and work from the Google Cybersecurity programme |
 

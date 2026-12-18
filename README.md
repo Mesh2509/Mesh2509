@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-v2.svg" width="100%" alt="Prathamesh Apsingekar - Cybersecurity Engineer" />
+  <img src="assets/banner-v3.svg" width="100%" alt="Prathamesh Apsingekar - Cybersecurity Engineer" />
 </p>
 
 <p align="center">

@@ -108,10 +108,12 @@
 <g font-family="monospace" font-size="13" fill="#7fe8c0" letter-spacing="1" dominant-baseline="central">
   <rect x="0" y="374" width="1280" height="46" fill="#000" opacity=".45"/>
   <rect x="0" y="374" width="1280" height="1" fill="#00ff9c" opacity=".25"/>
-  <circle cx="61" cy="397" r="5" fill="#00ff9c"><animate attributeName="opacity" values="1;.2;1" dur="1.4s" repeatCount="indefinite"/></circle>
-  <text x="76" y="397.5">SYSTEM SECURE</text>
-  <text x="640" y="397.5" text-anchor="middle">University of Warwick · United Kingdom</text>
-  <text x="1224" y="397.5" text-anchor="end">github.com/Mesh2509</text>
+  <circle cx="61" cy="397" r="5" fill="#00ff9c"><animate attributeName="opacity" values="1;.2;1" dur="1.4s" begin="0s" repeatCount="indefinite"/></circle>
+  <text x="76" y="397.5" textLength="114" lengthAdjust="spacingAndGlyphs">SYSTEM SECURE</text>
+  <circle cx="468" cy="397" r="5" fill="#00ff9c"><animate attributeName="opacity" values="1;.2;1" dur="1.4s" begin="0.45s" repeatCount="indefinite"/></circle>
+  <text x="483" y="397.5" textLength="334" lengthAdjust="spacingAndGlyphs">University of Warwick · United Kingdom</text>
+  <circle cx="1041" cy="397" r="5" fill="#00ff9c"><animate attributeName="opacity" values="1;.2;1" dur="1.4s" begin="0.9s" repeatCount="indefinite"/></circle>
+  <text x="1056" y="397.5" textLength="168" lengthAdjust="spacingAndGlyphs">github.com/Mesh2509</text>
 </g>
 </g>
 <rect x="1.5" y="1.5" width="1277" height="417" rx="17" fill="none" stroke="url(#neon)" stroke-width="2.5" opacity=".8"/>

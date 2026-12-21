@@ -59,7 +59,6 @@
 
 | Project | What it does |
 | --- | --- |
-| [**Simple Vulnerability Scanner**](https://github.com/Mesh2509/Simple_Vulnerability_Scanner) | A lightweight scanner for spotting common vulnerabilities |
 | **DoQfy** | Digital document verification using blockchain and IPFS (final-year project) |
 | **Digital Forensics** | Full forensic investigation of a supplied disk image with Autopsy, written up as a court-ready expert witness report with provenance pathway analysis of how files arrived on the device (WM9C1 coursework) |
 | **Network Security** | Secure network designed for MedTechnX Ltd., a healthcare tech firm (WM9PD coursework): VLSM, OSPF, DMZ, ZPF firewall, ACLs, AAA/RADIUS and SSH hardening in Cisco Packet Tracer |

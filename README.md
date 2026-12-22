@@ -12,12 +12,12 @@
 
 ## About Me
 
-- 🎓 Studying **MSc Cybersecurity Engineering** at the University of Warwick, with **Artificial Intelligence for Cyber Security** as my elective
-- 🛡️ Background in **application security**, **vulnerability assessment & penetration testing (VAPT)** and **digital forensics**
-- 🔗 Built a final-year project on **blockchain and IPFS** for tamper-proof document verification
-- 🌐 Previously a BE in Information Technology (Pune, 2021–2025) with a web development foundation (MERN)
-- 📚 Currently learning: network security, digital forensics, and applying AI to threat detection
-- 🤝 Open to collaborating on security tooling, CTF teams and research
+-  Studying **MSc Cybersecurity Engineering** at the University of Warwick, with **Artificial Intelligence for Cyber Security** as my elective
+-  Background in **application security**, **vulnerability assessment & penetration testing (VAPT)** and **digital forensics**
+-  Built a final-year project on **blockchain and IPFS** for tamper-proof document verification
+-  Previously a BE in Information Technology (Pune, 2021–2025) with a web development foundation (MERN)
+-  Currently learning: network security, digital forensics, and applying AI to threat detection
+-  Open to collaborating on security tooling, CTF teams and research
 
 ---
 
@@ -74,11 +74,11 @@
 
 ## Certifications and Learning
 
-- 🎯 **Certified Ethical Hacker (CEH)**, EC-Council (issued Mar 2026)
-- 🧪 **TryHackMe Advent of Cyber 2025**: completed all 24 challenges, see my [profile](https://tryhackme.com/p/Phoenixx25)
-- 🏦 **Mastercard Cybersecurity Virtual Experience (Forage)**
-- 🛡️ **Google Cybersecurity Professional Certificate** (Coursera, Feb 2026)
-- 🏅 **Warwick Award** and **CyberSafe** programme
+-  **Certified Ethical Hacker (CEH)**, EC-Council (issued Mar 2026)
+-  **TryHackMe Advent of Cyber 2025**: completed all 24 challenges, see my [profile](https://tryhackme.com/p/Phoenixx25)
+-  **Mastercard Cybersecurity Virtual Experience (Forage)**
+-  **Google Cybersecurity Professional Certificate** (Coursera, Feb 2026)
+-  **Warwick Award** and **CyberSafe** programme
 
 ---
 
